@@ -3393,6 +3393,17 @@
       "createdBy": "github-app",
       "updatedAt": "2026-11-24T07:15:09.688Z",
       "updatedBy": "github-app"
+    },
+    {
+      "id": 146,
+      "projectId": 55,
+      "week": "W48",
+      "content": "1. 和跨界合作，负责创意、方案、审核，我方负责制作。当前还在创意阶段，预计下周开始制作。",
+      "risk": null,
+      "createdAt": "2026-12-01T07:08:26.651Z",
+      "createdBy": "github-app",
+      "updatedAt": "2026-12-01T07:08:26.651Z",
+      "updatedBy": "github-app"
     }
   ]
 }
