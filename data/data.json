@@ -536,19 +536,6 @@
       "updatedBy": "(1830697675111735)"
     },
     {
-      "id": 43,
-      "name": "辣椒油",
-      "branch": 4,
-      "role": 3,
-      "saturation": "full",
-      "miaodaUserId": null,
-      "employeeType": "X1",
-      "createdAt": "2026-07-28T08:52:14.000Z",
-      "createdBy": "(1830697675111735)",
-      "updatedAt": "2026-07-28T08:52:14.000Z",
-      "updatedBy": "(1830697675111735)"
-    },
-    {
       "id": 44,
       "name": "花祈",
       "branch": 4,
