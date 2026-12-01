@@ -1752,6 +1752,28 @@
       "createdBy": "github-app",
       "updatedAt": "2026-12-01T06:28:15.386Z",
       "updatedBy": "github-app"
+    },
+    {
+      "id": 56,
+      "name": "关羽奖池",
+      "status": "inprogress",
+      "branch": 3,
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-09",
+      "members": [
+        8,
+        9,
+        21
+      ],
+      "platform": "游戏",
+      "business": "泡芙",
+      "projectManager": "八喜",
+      "duration": "5S",
+      "isCase": false,
+      "createdAt": "2026-12-01T06:35:07.511Z",
+      "createdBy": "github-app",
+      "updatedAt": "2026-12-01T06:35:07.511Z",
+      "updatedBy": "github-app"
     }
   ],
   "weeklyProgress": [
