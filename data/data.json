@@ -237,19 +237,6 @@
       "updatedBy": "()"
     },
     {
-      "id": 11,
-      "name": "松鼠",
-      "branch": 2,
-      "role": 3,
-      "saturation": "full",
-      "miaodaUserId": null,
-      "employeeType": "正式",
-      "createdAt": "2026-07-16T07:18:01.000Z",
-      "createdBy": "()",
-      "updatedAt": "2026-07-16T07:18:01.000Z",
-      "updatedBy": "()"
-    },
-    {
       "id": 12,
       "name": "维生素",
       "branch": 1,
