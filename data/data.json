@@ -1803,6 +1803,32 @@
       "createdBy": "github-app",
       "updatedAt": "2026-11-24T07:16:41.298Z",
       "updatedBy": "github-app"
+    },
+    {
+      "id": 55,
+      "name": "瑞幸星座mini杯-摩羯座周边视频",
+      "status": "prescheduled",
+      "branch": 3,
+      "startDate": "2026-12-04",
+      "endDate": "2027-01-08",
+      "members": [
+        6,
+        16,
+        21,
+        24,
+        26,
+        30,
+        37
+      ],
+      "platform": "跨界",
+      "business": "闪闪",
+      "projectManager": "知知",
+      "duration": "30S",
+      "isCase": false,
+      "createdAt": "2026-12-01T06:28:15.386Z",
+      "createdBy": "github-app",
+      "updatedAt": "2026-12-01T06:28:15.386Z",
+      "updatedBy": "github-app"
     }
   ],
   "weeklyProgress": [
