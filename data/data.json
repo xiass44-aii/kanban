@@ -1774,6 +1774,28 @@
       "createdBy": "github-app",
       "updatedAt": "2026-12-01T06:35:07.511Z",
       "updatedBy": "github-app"
+    },
+    {
+      "id": 57,
+      "name": "伊利26年小奶人大事件营销",
+      "status": "inprogress",
+      "branch": 2,
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-27",
+      "members": [
+        6,
+        8,
+        47
+      ],
+      "platform": "跨界",
+      "business": "闪闪",
+      "projectManager": "八喜",
+      "duration": "45S",
+      "isCase": false,
+      "createdAt": "2026-12-01T06:37:32.734Z",
+      "createdBy": "github-app",
+      "updatedAt": "2026-12-01T06:37:32.734Z",
+      "updatedBy": "github-app"
     }
   ],
   "weeklyProgress": [
