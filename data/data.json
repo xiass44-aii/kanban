@@ -523,19 +523,6 @@
       "updatedBy": "(1830697675111735)"
     },
     {
-      "id": 41,
-      "name": "炸蛋",
-      "branch": 4,
-      "role": 3,
-      "saturation": "full",
-      "miaodaUserId": null,
-      "employeeType": "X1",
-      "createdAt": "2026-07-28T08:51:56.000Z",
-      "createdBy": "(1830697675111735)",
-      "updatedAt": "2026-07-28T08:51:56.000Z",
-      "updatedBy": "(1830697675111735)"
-    },
-    {
       "id": 42,
       "name": "木鱼",
       "branch": 4,
