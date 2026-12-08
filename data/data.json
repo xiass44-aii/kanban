@@ -3544,6 +3544,17 @@
       "createdBy": "github-app",
       "updatedAt": "2026-12-08T07:09:15.959Z",
       "updatedBy": "github-app"
+    },
+    {
+      "id": 160,
+      "projectId": 40,
+      "week": "W50",
+      "content": "验收5条，还有一条修改中，预计本周交付",
+      "risk": null,
+      "createdAt": "2026-12-08T07:10:04.134Z",
+      "createdBy": "github-app",
+      "updatedAt": "2026-12-08T07:10:04.134Z",
+      "updatedBy": "github-app"
     }
   ]
 }
