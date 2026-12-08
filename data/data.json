@@ -302,19 +302,6 @@
       "updatedBy": "()"
     },
     {
-      "id": 18,
-      "name": "邦子",
-      "branch": 3,
-      "role": 3,
-      "saturation": "full",
-      "miaodaUserId": null,
-      "employeeType": "正式",
-      "createdAt": "2026-07-16T07:18:01.000Z",
-      "createdBy": "()",
-      "updatedAt": "2026-07-16T07:18:01.000Z",
-      "updatedBy": "()"
-    },
-    {
       "id": 21,
       "name": "牧植",
       "branch": 3,
