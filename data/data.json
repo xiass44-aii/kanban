@@ -1827,6 +1827,26 @@
       "createdBy": "github-app",
       "updatedAt": "2026-12-08T07:13:59.509Z",
       "updatedBy": "github-app"
+    },
+    {
+      "id": 59,
+      "name": "诺斯加尔CGNSJAYZ/NSJAYZ",
+      "status": "prescheduled",
+      "branch": 4,
+      "startDate": "2026-12-08",
+      "endDate": "2026-12-14",
+      "members": [
+        26
+      ],
+      "platform": "游戏",
+      "business": "砍砍",
+      "projectManager": null,
+      "duration": null,
+      "isCase": false,
+      "createdAt": "2026-12-08T07:15:48.126Z",
+      "createdBy": "github-app",
+      "updatedAt": "2026-12-08T07:15:48.126Z",
+      "updatedBy": "github-app"
     }
   ],
   "weeklyProgress": [
