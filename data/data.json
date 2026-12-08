@@ -3489,6 +3489,17 @@
       "createdBy": "github-app",
       "updatedAt": "2026-12-08T07:01:34.650Z",
       "updatedBy": "github-app"
+    },
+    {
+      "id": 155,
+      "projectId": 52,
+      "week": "W50",
+      "content": "本周四客户汇报",
+      "risk": null,
+      "createdAt": "2026-12-08T07:02:32.515Z",
+      "createdBy": "github-app",
+      "updatedAt": "2026-12-08T07:02:32.515Z",
+      "updatedBy": "github-app"
     }
   ]
 }
