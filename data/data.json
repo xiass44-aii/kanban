@@ -3478,6 +3478,17 @@
       "createdBy": "github-app",
       "updatedAt": "2026-12-01T07:19:08.011Z",
       "updatedBy": "github-app"
+    },
+    {
+      "id": 154,
+      "projectId": 55,
+      "week": "W50",
+      "content": "前期方案确认中，配合出前期测试，确认无误后进入制作。",
+      "risk": null,
+      "createdAt": "2026-12-08T07:01:34.650Z",
+      "createdBy": "github-app",
+      "updatedAt": "2026-12-08T07:01:34.650Z",
+      "updatedBy": "github-app"
     }
   ]
 }
