@@ -3500,6 +3500,17 @@
       "createdBy": "github-app",
       "updatedAt": "2026-12-08T07:02:32.515Z",
       "updatedBy": "github-app"
+    },
+    {
+      "id": 156,
+      "projectId": 57,
+      "week": "W50",
+      "content": "设定已经跟客户确定，进入单帧制作，1正式员工+学员制作",
+      "risk": null,
+      "createdAt": "2026-12-08T07:07:43.446Z",
+      "createdBy": "github-app",
+      "updatedAt": "2026-12-08T07:07:43.446Z",
+      "updatedBy": "github-app"
     }
   ]
 }
