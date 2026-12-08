@@ -1804,6 +1804,29 @@
       "createdBy": "github-app",
       "updatedAt": "2026-12-01T06:37:32.734Z",
       "updatedBy": "github-app"
+    },
+    {
+      "id": 58,
+      "name": "CM面具女角色大招",
+      "status": "prescheduled",
+      "branch": 3,
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-18",
+      "members": [
+        4,
+        6,
+        8,
+        9
+      ],
+      "platform": "游戏",
+      "business": "泡芙",
+      "projectManager": "八喜",
+      "duration": "30S",
+      "isCase": false,
+      "createdAt": "2026-12-08T07:13:59.509Z",
+      "createdBy": "github-app",
+      "updatedAt": "2026-12-08T07:13:59.509Z",
+      "updatedBy": "github-app"
     }
   ],
   "weeklyProgress": [
