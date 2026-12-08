@@ -3566,6 +3566,17 @@
       "createdBy": "github-app",
       "updatedAt": "2026-12-08T07:11:04.390Z",
       "updatedBy": "github-app"
+    },
+    {
+      "id": 162,
+      "projectId": 21,
+      "week": "W50",
+      "content": "下周整体结束，预计下周四安排部门团建",
+      "risk": null,
+      "createdAt": "2026-12-08T07:11:38.643Z",
+      "createdBy": "github-app",
+      "updatedAt": "2026-12-08T07:11:38.643Z",
+      "updatedBy": "github-app"
     }
   ]
 }
