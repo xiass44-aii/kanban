@@ -3555,6 +3555,17 @@
       "createdBy": "github-app",
       "updatedAt": "2026-12-08T07:10:04.134Z",
       "updatedBy": "github-app"
+    },
+    {
+      "id": 161,
+      "projectId": 32,
+      "week": "W50",
+      "content": "下周交客户，预约本月底线下讲标",
+      "risk": null,
+      "createdAt": "2026-12-08T07:11:04.390Z",
+      "createdBy": "github-app",
+      "updatedAt": "2026-12-08T07:11:04.390Z",
+      "updatedBy": "github-app"
     }
   ]
 }
