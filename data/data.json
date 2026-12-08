@@ -1847,6 +1847,26 @@
       "createdBy": "github-app",
       "updatedAt": "2026-12-08T07:15:48.126Z",
       "updatedBy": "github-app"
+    },
+    {
+      "id": 60,
+      "name": "日月同错AI混制",
+      "status": "prescheduled",
+      "branch": 1,
+      "startDate": "2026-12-15",
+      "endDate": "2027-02-05",
+      "members": [
+        16
+      ],
+      "platform": "平台",
+      "business": "长风",
+      "projectManager": "知知",
+      "duration": null,
+      "isCase": false,
+      "createdAt": "2026-12-08T07:21:17.778Z",
+      "createdBy": "github-app",
+      "updatedAt": "2026-12-08T07:21:17.778Z",
+      "updatedBy": "github-app"
     }
   ],
   "weeklyProgress": [
