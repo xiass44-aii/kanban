@@ -1593,14 +1593,13 @@
     {
       "id": 49,
       "name": "春节财神",
-      "status": "inprogress",
+      "status": "delivered",
       "branch": 3,
       "startDate": "2026-11-09",
       "endDate": "2026-11-23",
       "members": [
         8,
         9,
-        18,
         30
       ],
       "platform": "游戏",
