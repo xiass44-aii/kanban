@@ -3709,6 +3709,17 @@
       "createdBy": "github-app",
       "updatedAt": "2026-12-22T07:11:13.116Z",
       "updatedBy": "github-app"
+    },
+    {
+      "id": 174,
+      "projectId": 57,
+      "week": "W52",
+      "content": "本周交付",
+      "risk": null,
+      "createdAt": "2026-12-22T07:12:11.595Z",
+      "createdBy": "github-app",
+      "updatedAt": "2026-12-22T07:12:11.595Z",
+      "updatedBy": "github-app"
     }
   ]
 }
