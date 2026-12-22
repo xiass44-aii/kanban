@@ -3698,6 +3698,17 @@
       "createdBy": "github-app",
       "updatedAt": "2026-12-22T07:10:22.819Z",
       "updatedBy": "github-app"
+    },
+    {
+      "id": 173,
+      "projectId": 55,
+      "week": "W52",
+      "content": "客户要求反复，单帧进行中，已跟客户同步过程中延期风险。",
+      "risk": null,
+      "createdAt": "2026-12-22T07:11:13.116Z",
+      "createdBy": "github-app",
+      "updatedAt": "2026-12-22T07:11:13.116Z",
+      "updatedBy": "github-app"
     }
   ]
 }
