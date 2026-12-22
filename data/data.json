@@ -3687,6 +3687,17 @@
       "createdBy": "github-app",
       "updatedAt": "2026-12-15T07:12:02.769Z",
       "updatedBy": "github-app"
+    },
+    {
+      "id": 172,
+      "projectId": 58,
+      "week": "W52",
+      "content": "客户要求CG标准，无法跟项目原定目标对齐，跟商务达成一致清算",
+      "risk": null,
+      "createdAt": "2026-12-22T07:10:22.819Z",
+      "createdBy": "github-app",
+      "updatedAt": "2026-12-22T07:10:22.819Z",
+      "updatedBy": "github-app"
     }
   ]
 }
