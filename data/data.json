@@ -1835,6 +1835,27 @@
       "createdBy": "github-app",
       "updatedAt": "2026-12-22T07:15:15.135Z",
       "updatedBy": "github-app"
+    },
+    {
+      "id": 60,
+      "name": "FF十周年logo演绎",
+      "status": "inprogress",
+      "branch": 3,
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-31",
+      "members": [
+        21,
+        24
+      ],
+      "platform": "游戏",
+      "business": "砍砍",
+      "projectManager": "知知",
+      "duration": "5s",
+      "isCase": true,
+      "createdAt": "2026-12-22T07:16:45.266Z",
+      "createdBy": "github-app",
+      "updatedAt": "2026-12-22T07:16:45.266Z",
+      "updatedBy": "github-app"
     }
   ],
   "weeklyProgress": [
